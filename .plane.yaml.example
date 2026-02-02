@@ -1,0 +1,14 @@
+# Plane CLI Configuration
+# Copy this file to ~/.plane.yaml and fill in your values
+
+# Required: Your Plane API key (from Profile Settings > Personal Access Tokens)
+api_key: plane_api_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+# Optional: Custom base URL (defaults to https://api.plane.so)
+# base_url: https://api.plane.so
+
+# Optional: Default workspace slug (can be overridden with --workspace)
+# workspace: my-workspace
+
+# Optional: Default project ID (can be overridden with --project)
+# project: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
